@@ -1,0 +1,23 @@
+Variable,Missing_Count,Missing_Rate,Action,Rationale
+MH2,4397980.0,67.22,Drop,Missingness > 60% (low information density)
+MH3,5984584.0,91.47,Drop,Missingness > 60% (low information density)
+SUB,5605199.0,85.67,Drop,Missingness > 60% (low information density)
+EMPLOY,4113658.0,62.87,Drop,Missingness > 60% (low information density)
+DETNLF,5411801.0,82.72,Drop,Missingness > 60% (low information density)
+VETERAN,3958000.0,60.5,Drop,Missingness > 60% (low information density)
+SPHSERVICE,0.0,0.0,Merged & Dropped,"Consolidated into SERVICE_TYPE (priority: ['SPHSERVICE', 'CMPSERVICE', 'OPISERVICE', 'RTCSERVICE', 'IJSSERVICE'])"
+CMPSERVICE,0.0,0.0,Merged & Dropped,"Consolidated into SERVICE_TYPE (priority: ['SPHSERVICE', 'CMPSERVICE', 'OPISERVICE', 'RTCSERVICE', 'IJSSERVICE'])"
+OPISERVICE,0.0,0.0,Merged & Dropped,"Consolidated into SERVICE_TYPE (priority: ['SPHSERVICE', 'CMPSERVICE', 'OPISERVICE', 'RTCSERVICE', 'IJSSERVICE'])"
+RTCSERVICE,0.0,0.0,Merged & Dropped,"Consolidated into SERVICE_TYPE (priority: ['SPHSERVICE', 'CMPSERVICE', 'OPISERVICE', 'RTCSERVICE', 'IJSSERVICE'])"
+IJSSERVICE,0.0,0.0,Merged & Dropped,"Consolidated into SERVICE_TYPE (priority: ['SPHSERVICE', 'CMPSERVICE', 'OPISERVICE', 'RTCSERVICE', 'IJSSERVICE'])"
+SERVICE_TYPE,0.0,0.0,Added,Single primary service setting derived from service indicators
+AGE_LABEL,4796.0,0.07,Added,Mapped numeric AGE codes to descriptive age ranges (1–14 → 0–11 to 65+)
+SEX_LABEL,10656.0,0.16,Added,"Mapped SEX codes (1=Male, 2=Female) to readable labels"
+RACE_LABEL,734224.0,11.22,Added,Mapped RACE codes (1–6) to descriptive racial categories
+ETHNIC_LABEL,889373.0,13.59,Added,Mapped ETHNIC codes (1–4) to Hispanic origin categories
+EDUC_LABEL,3535286.0,54.03,Added,Mapped EDUC codes (1–5) to education attainment levels
+LIVARAG_LABEL,2655730.0,40.59,Added,Mapped LIVARAG codes (1–3) to residential status labels
+YEAR,,,Dropped,All records belong to the same year (2021); redundant column removed to simplify schema.
+"CASEID, STATEFIP, NUMMHS, SERVICE_TYPE, AGE_LABEL, SEX_LABEL, RACE_LABEL, ETHNIC_LABEL, EDUC_LABEL, LIVARAG_LABEL",,,Grouped into logical table,Columns grouped into client table (core client info and demographic labels) under 3NF schema design.
+"CASEID, MH_LABEL, SMISED, SAP, TRAUSTREFLG, ANXIETYFLG, ADHDFLG, CONDUCTFLG, DELIRDEMFLG, BIPOLARFLG, DEPRESSFLG, ODDFLG, PDDFLG, PERSONFLG, SCHIZOFLG, ALCSUBFLG, OTHERDISFLG",,,Grouped into logical table,Columns grouped into client_diagnosis_flags table (diagnosis and flag indicators).
+"STATEFIP, DIVISION, REGION",,,Grouped into logical table,Columns grouped into geography table (geographic reference data).

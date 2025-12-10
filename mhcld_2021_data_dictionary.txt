@@ -1,0 +1,65 @@
+========================================
+DATA DICTIONARY – MH-CLD 2021 (Public Use File)
+========================================
+Scope: Client-level records for individuals served by State Mental Health Agencies (SMHAs) during the state-defined 12‑month reporting period (2021). Many fields are numeric codes; consult official code mappings when analyzing. Missing/unknown/not collected/invalid is typically coded as -9.
+
+IDENTIFIERS & TIME
+- CASEID – Program-generated case identifier (unique per record).
+- YEAR – End year of the reporting period (e.g., 2021).
+
+DEMOGRAPHICS
+- AGE – Age group (recoded categorical ranges; derived from DOB at midpoint of reporting period).
+- SEX – Client’s sex (most recent at end of reporting period).
+- RACE – Race (most recent at end of reporting period; includes “some other race alone/two or more races”).
+- ETHNIC – Hispanic/Latino origin (Mexican, Puerto Rican, Other Hispanic, Not Hispanic).
+- EDUC – Education level (current grade for children; highest grade/attainment for others).
+- MARSTAT – Marital status (never married; now married; separated; divorced/widowed).
+- VETERAN – Veteran status (has ever served on active duty per definition).
+
+GEOGRAPHY
+- STATEFIP – Reporting state (FIPS-based code).
+- DIVISION – Census division (9 divisions + “other jurisdictions”).
+- REGION – Census region (Northeast, Midwest, South, West + “other jurisdictions”).
+
+SERVICES / SETTINGS
+- SPHSERVICE – Received services in a state psychiatric hospital (SMHA-funded/operated).
+- CMPSERVICE – Received services in SMHA-funded/operated community-based programs (e.g., CMHCs, outpatient, PACT, CSP).
+- OPISERVICE – Received services in other psychiatric inpatient centers (licensed/contracted through SMHA).
+- RTCSERVICE – Received services in a residential treatment center (primarily for youth; some adult care).
+- IJSSERVICE – Received services in institutions under the justice system (e.g., jail, prison, juvenile detention).
+
+DIAGNOSES (PRIMARY FIELDS)
+- MH1 – First (primary) mental health diagnosis category during reporting period.
+- MH2 – Second mental health diagnosis category during reporting period.
+- MH3 – Third mental health diagnosis category during reporting period.
+- SUB – Substance use diagnosis category (most recent during reporting period).
+- NUMMHS – Count of valid mental health diagnoses reported (0–3).
+
+CLINICAL FLAGS (DERIVED FROM MH1–MH3)
+- TRAUSTREFLG – Trauma‑ or stressor‑related disorder reported (any of MH1–MH3).
+- ANXIETYFLG – Anxiety disorder reported (any of MH1–MH3).
+- ADHDFLG – Attention‑deficit/hyperactivity disorder reported (any of MH1–MH3).
+- CONDUCTFLG – Conduct disorder reported (any of MH1–MH3).
+- DELIRDEMFLG – Delirium/dementia disorder reported (any of MH1–MH3).
+- BIPOLARFLG – Bipolar disorder reported (any of MH1–MH3).
+- DEPRESSFLG – Depressive disorder reported (any of MH1–MH3).
+- ODDFLG – Oppositional defiant disorder reported (any of MH1–MH3).
+- PDDFLG – Pervasive developmental disorder reported (any of MH1–MH3).
+- PERSONFLG – Personality disorder reported (any of MH1–MH3).
+- SCHIZOFLG – Schizophrenia or other psychotic disorder reported (any of MH1–MH3).
+- ALCSUBFLG – Alcohol or substance‑related disorder reported (any of MH1–MH3).
+- OTHERDISFLG – Other mental disorder/condition reported (any of MH1–MH3).
+
+SOCIOECONOMIC / HOUSING
+- EMPLOY – Employment status at discharge or period end (for clients 16+ in non‑institutional settings).
+- DETNLF – Detailed category for “not in labor force” (retired/disabled, student, homemaker, sheltered/non‑competitive, other).
+- LIVARAG – Residential status at discharge or period end (homelessness, private residence, other).
+
+PROGRAMMATIC STATUS
+- SMISED – Serious Mental Illness (SMI) / Serious Emotional Disturbance (SED) status by state definition.
+- SAP – Substance use disorder status (based on diagnosis and/or other identification methods).
+
+NOTES
+• Many fields are recoded/grouped for confidentiality (e.g., age bands); certain variables are created flags derived from MH1–MH3.
+• The public use file is de‑identified (HIPAA‑compliant); do not attempt re‑identification.
+• Some states/jurisdictions may be excluded in 2021; coverage reflects SMHA‑funded services only.
